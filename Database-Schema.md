@@ -18,7 +18,7 @@
 * `has_many reviews`
 * `has_many favorited_restaurants`
 
-## restaurants
+## `restaurants`
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
@@ -34,3 +34,21 @@
 * index on `name, unique: true`
 * `has_many reservations`
 * `has_many reviews`
+
+## `reservations`
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| user_id | integer | indexed, foreign key |
+| restaurant_id | integer | not null, indexed, foreign key |
+| first_name | string | not null |
+| last_name | string | not null |
+| date | string | not null |
+| time | string | not null |
+| party_size | integer | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* index on `user_id, restaurant_id`
+* `belongs_to user`, optional: true (because logged out users should be able to make reservations)
+* `belongs_to restaurant`
