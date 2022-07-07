@@ -28,6 +28,7 @@
 | phone_number | string | not null |
 | menu | string | not null |
 | price_range | string | not null |
+| food_type | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
