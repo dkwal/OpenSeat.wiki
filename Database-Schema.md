@@ -58,6 +58,7 @@
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key |
+| body | text | |
 | restaurant_id | integer | not null, indexed, foreign key |
 | overall_rating | integer | not null |
 | food_rating | integer | not null |
