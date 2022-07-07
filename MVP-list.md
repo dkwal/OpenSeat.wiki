@@ -8,7 +8,7 @@ OpenSeat is an OpenTable clone. OpenSeat is a restaurant reservation website tha
 
 ## Search Restaurants (3 days)
 
-## Comments/Reviews (3 days)
+## Reviews (3 days)
 
 ## Favorite Restaurants (2 days)
 
