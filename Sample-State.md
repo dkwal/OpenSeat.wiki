@@ -20,6 +20,8 @@
                 address: "235 E Middlefield Rd #1A, Mountain View, CA 94043",
                 phoneNumber: "(650) 967-0507",
                 menu: "http://costena.com/",
+                priceRange: "$10 - $15",
+                foodType: "Mexican",
                 reservations: [5],
                 reviews: [7]
             }
