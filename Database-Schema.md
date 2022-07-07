@@ -1,5 +1,6 @@
 # Postgres Database Schema
 
+## `users`
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
@@ -11,3 +12,25 @@
 | updated_at | datetime | not null |
 
 * index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* `has_many reservations`
+* `has_many reviews`
+* `has_many favorited_restaurants`
+
+## restaurants
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| name | string | not null, indexed, unique |
+| description | text | not null |
+| address | string | not null |
+| phone_number | string | not null |
+| menu | string | not null |
+| price_range | string | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* index on `name, unique: true`
+* `has_many reservations`
+* `has_many reviews`
