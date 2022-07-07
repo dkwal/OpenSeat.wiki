@@ -26,7 +26,7 @@ The routes below will render the `[Main Component]` for each page. The `NavHeade
   * `UserInfo`
   * `Reservations`
   * `Favorites`
-* `/restaurants/:restaurantId
+* `/restaurants/:restaurantId`
   * `RestaurantDetails`
   * `RestaurantReviewIndex`
 * `/reservations/new`
