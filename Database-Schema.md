@@ -44,7 +44,7 @@
 | restaurant_id | integer | not null, indexed, foreign key |
 | first_name | string | not null |
 | last_name | string | not null |
-| date | string | not null |
+| date | date | not null |
 | time | string | not null |
 | party_size | integer | not null |
 | phone_number | string | not null |
